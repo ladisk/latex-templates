@@ -1,0 +1,1 @@
+Example figures for the template. Figure 2.3 is composed of shots_a.png and shots_b.png with the subfigure environment. Replace these examples with your own figures and update the paths in stateOfTheArt/stateOfTheArt.tex.

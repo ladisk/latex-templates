@@ -1,85 +1,59 @@
-# Predloga zaključnih del FS — september 2026
+# Predloga zaključnih del na FS – september 2026
 
-Skupna slovenska predloga za zaključne naloge UN I. stopnje RRP,
-diplomska dela VS I. stopnje PAP in magistrska dela II. stopnje.
-Privzeto je izbrana zaključna naloga UN. Predloga za doktorska dela je v mapi
-[Doktorska dela](../Doktorska%20dela/README.md).
+Slovenska predloga za zaključne naloge UN I. stopnje RRP, diplomska dela VS I. stopnje PAP in magistrska dela II. stopnje. Privzeto je izbrana zaključna naloga UN.
+
+Vsebina vzorčnega PDF-ja je usklajena s potrjeno Wordovo predlogo `Predloga-zakljucnih-del-na-FS-september2026_v2.docx`. Navodila, ki v Wordu opisujejo delo s slogi, meniji in polji, so v LaTeX predlogi nadomeščena z ustreznimi navodili za LaTeX.
 
 ## Uporaba
 
-1. V podatki.tex izpolnite podatke in izberite natanko eno definicijo \tipDela.
-2. Uredite zahvalo, oba izvlečka, ključne besede in seznama oznak.
-3. Podpisano temo shranite v tema.pdf ob predloga.tex. Vključijo se vse strani.
-4. Nadomestite vzorčno besedilo v datotekah poglavij in vire v References.bib.
-5. Odstranite vzorčno prilogo ali jo nadomestite z lastnimi prilogami.
-6. Iz te mape izvedite:
+1. V `podatki.tex` izpolnite podatke in izberite natanko eno definicijo `\tipDela`. Za prazno polje somentorja uporabite `\newcommand{\somentor}{}`.
+2. Uredite zahvalo, izvlečka, ključne besede in seznama simbolov ter okrajšav. Za izpust zahvale uporabite `\zahvalafalse`.
+3. Podpisano temo shranite kot `tema.pdf` ob glavno datoteko. Vključene bodo vse strani. Če datoteke ni, se prikaže enaka nadomestna stran kot v Wordu.
+4. Zamenjajte vzorčno vsebino poglavij in vire v `References.bib`. Vzorčna priloga A vsebuje navodila za delo s to LaTeX predlogo.
+5. Vzorčno prilogo odstranite ali nadomestite z lastnimi prilogami.
+6. Prevedite dokument in vedno preglejte nastali `predloga.pdf`.
 
-       xelatex -interaction=nonstopmode -halt-on-error predloga.tex
-       bibtex predloga
-       xelatex -interaction=nonstopmode -halt-on-error predloga.tex
-       xelatex -interaction=nonstopmode -halt-on-error predloga.tex
+## Prevajanje
 
-Potrebujete sodobno distribucijo TeX in nameščeno pisavo Times New Roman.
-V PowerShellu lahko celoten postopek izvedete tudi z .\build.ps1.
-V TeXstudiu nastavite predloga.tex kot glavni dokument in prevajalnik XeLaTeX.
-Nastavitve dopuščajo tudi LuaLaTeX, referenčni postopek pa uporablja XeLaTeX.
-PDFLaTeX ni podprt, ker želimo uporabiti dejansko Wordovo pisavo.
-Matematika za zdaj ohranja standardne pisave LaTeX iz prejšnjih predlog.
+Uporabite Tectonic ali sodobni XeLaTeX s programom BibTeX. PDFLaTeX ni podprt. Pisava besedila je prosto dostopna **TeX Gyre Termes**, matematika uporablja standardne pisave LaTeX. Microsoftova pisava Times New Roman ni potrebna. Pri običajni distribuciji TeX morajo biti nameščeni paketi in pisave TeX Gyre ter Latin Modern.
 
-## Povezava s starimi predlogami
+Preverjeni postopek s Tectonicom:
 
-Ohranjeni so razred book, delitev po mapah prveStrani, oznake, uvod,
-teorija, metodologija, rezultati, diskusija, zakljucki, dodatki,
-znana imena podatkovnih ukazov ter uporaba natbib, BibTeX, fancyhdr,
-titlesec, tocloft, longtable in drugih paketov iz starih predlog LADISK.
-Podatki in oblikovne nastavitve so zaradi preglednosti izločeni iz glavne datoteke.
+```sh
+tectonic --keep-logs --keep-intermediates --synctex predloga.tex
+```
 
-Spremembe temeljijo na priloženih dokumentih
-Predloga-zakljucnih-del-na-FS-september2026.docx in
-Navodila-za-izdelavo-in-oblikovni-izgled-zakljucnih-nalog-diplomskih-in-magistrskih-del-september2026 Track changes.docx.
-Pri navodilih je bila brana vsebina z vključenimi vstavitvami in izpuščenimi
-izbrisi sledenja spremembam.
+Tectonic sam izvede BibTeX in potrebne ponovitve prevoda. Ob prvem prevodu lahko prenese manjkajoče pakete in pisave. V macOS/Linux lahko uporabite `bash build.sh`; v PowerShellu `./build.ps1`. Skripti uporabita Tectonic, če je nameščen, sicer XeLaTeX in BibTeX.
 
-- Vsi trije programi uporabljajo dvostranski A4, zrcalne robove 30/25 mm,
-  zgornji rob 30 mm in spodnji rob 25 mm; poglavja se začnejo na lihih straneh.
-- Osnovna pisava je Times New Roman 12 pt, razmik vrstic 1,15, odstavki so brez
-  zamika prve vrstice. Razmik med odstavki je 8 pt (sosednja Wordova odmika se
-  ne seštevata). Zaradi različnih mehanizmov stavljenja prelomi niso nujno
-  enaki kot v Wordu.
-- Naslovi vsebinskih poglavij imajo 24 pt, podnaslovi 18 in 14 pt;
-  četrta raven je 12 pt, neoštevilčena in brez vpisa v kazalo.
-- Formalni naslovi imajo 18 pt in spodnjo črto. Seznama simbolov in okrajšav
-  sta vključena v kazalo, zahvala in izvlečka pa ne. Ločenih kazal slik in
-  preglednic ni, skladno z novo Wordovo predlogo.
-- Štetje formalnih strani se začne pri notranji naslovnici, vidno številčenje
-  pri zahvali oziroma izvlečku; vsebinski del se začne z arabskim 1.
-- Izvlečka imata po navodilih praviloma 150–300 besed in največ pol strani.
-- Literatura in priloge so neoštevilčene, vendar vključene v kazalo.
-  Za priloge uporabite \priloga{Naslov}, za njihove podnaslove ukaze z zvezdico.
-- Bibliografski slog FS2026.bst nadomesti IEEEtran_slo.bst: podpira DOI,
-  URL z datumom ogleda v polju urldate, navedbo prvih dveh avtorjev/urednikov
-  in »et al.« pri več kot dveh ter vrstni red citiranja.
-  Podprti so knjige, članki, poglavja, konferenčni prispevki, zaključna dela,
-  poročila in splošni zapisi misc. Pri zaključnih delih vnesite slovenski
-  naziv vrste dela v type. Pri neobičajnih virih preverite končni zapis.
+Ročni postopek z XeLaTeXom:
 
-Oblikovne primere smo pripravili na novo; številke v preglednici niso
-raziskovalni podatki. Wordove očitne napake pri enotah (npr. m² za volumen)
-niso prenesene. Referenčni dokumenti ostajajo v lokalni mapi _word_templates.
+```sh
+xelatex -synctex=1 -interaction=nonstopmode -halt-on-error predloga.tex
+bibtex predloga
+xelatex -synctex=1 -interaction=nonstopmode -halt-on-error predloga.tex
+xelatex -synctex=1 -interaction=nonstopmode -halt-on-error predloga.tex
+```
 
-## Pred oddajo
+V urejevalniku nastavite `predloga.tex` kot glavni dokument in XeLaTeX kot prevajalnik. LuaLaTeX ni bil posebej preverjen. Za končno oddajo preverite še zahteve fakultete glede formata PDF; skladnost s PDF/A s to predlogo ni deklarirana.
 
-Preverite dejanske podatke, vstavljeno podpisano temo, izvlečka, vire in
-odstranitev navodil. Po priloženih navodilih je okvir vsebinskega obsega
-UN 30–60, VS 40–80 in MAG 50–100 strani; vzorčna predloga teh obsegov ne dosega.
-Predloga izdela običajen PDF. Skladnost s PDF/A ni deklarirana ali preverjena;
-starega paketa pdfx nismo samodejno prenesli v novi postopek XeLaTeX.
+## Oblikovanje in sklici
 
-## Preverjanje prve različice
+- Dvostranski A4, notranji/zunanji rob 30/25 mm, zgornji/spodnji rob 30/25 mm. Glavna poglavja se začnejo na lihih straneh.
+- Besedilo in vsi vnosi kazala imajo fizično velikost 12 pt. Prva raven kazala je krepka, vključno z obema seznamoma, literaturo in prilogo; nižje ravni so navadne.
+- Četrta raven (`\subsubsection`) je neoštevilčena in se ne vpisuje v kazalo. V prilogah uporabljajte podnaslove z zvezdico, npr. `\section*{Naslov}`.
+- Formalne strani se štejejo z rimskimi številkami od notranje naslovnice. Vsebinsko številčenje se začne z 1 in se nadaljuje skozi literaturo. Priloge nadaljujejo notranji števec, zato lahko kazalo pokaže njihov začetek, vendar na straneh prilog ni natisnjenih številk ali glav. Zaključni dve strani sta povsem prazni.
+- Prilogo začnete z `\priloga{Naslov}`. Po potrebi uporabite krajši naslov za kazalo: `\priloga[Kratki naslov]{Daljši naslov}`.
+- Uporabljajte prave sklice: `\label{...}`, `\ref{...}`, za enačbe `\eqref{...}`, za vire `\cite{...}`. Slike, preglednice in enačbe se številčijo po poglavjih.
+- Slike in preglednice so plavajoči elementi (`[htbp]`); LaTeX jih postavi sam, zato ročni prelomi strani niso potrebni. Več povezanih delov slike združite z okoljem `subfigure` (primer je slika 2.3).
 
-28. septembra 2026 je bil izveden celoten prevod z XeLaTeXom in BibTeXom.
-Vzorčni PDF ima 38 strani; končni dnevnik je brez opozoril in presežnih vrstic.
-Pregledani so bili izbrani prikazi strani, kazalo, bibliografski sklici,
-začetki poglavij na lihih straneh in številčenje. Preizkušena je tudi različica
-brez zahvale, s somentorjem, z dvostransko podpisano temo in dvema prilogama.
-Vsi dodatni bibliografski tipi in LuaLaTeX še niso bili posebej preverjeni.
+## Bibliografija
+
+`FS2026.bst` uporablja vrstni red prvega citiranja, številčne sklice, DOI in spletne naslove z datumom ogleda (`urldate`). Privzeto navaja največ dva avtorja ali urednika in nato *et al.*. Vnesete lahko tudi `and others`. V `References.bib` zato navedite vse avtorje.
+
+Zapis ustanove pri ISO 690 je v Wordovem glavnem seznamu in prilogi zapisan z različnima angleškima pravopisnima različicama; oba izvirna zapisa sta ohranjena.
+
+## Preverjanje posodobitve, 4. december 2026
+
+Besedilo, številčenje naslovov, podatki preglednic, napisi slik in sklici so usklajeni s potrjeno Wordovo predlogo v2. Oblika (robovi, pisave, razmiki, kazalo, glave) sledi Wordu, razporeditev po straneh pa ne v celoti: slike in preglednice so plavajoče, vzorčni vir s tremi avtorji je zapisan s skrajšanjem *et al.* v skladu s pravilom, priloga A pa namesto navodil za Word vsebuje navodila za LaTeX.
+
+Končni prevod je bil opravljen z XeLaTeXom in BibTeXom (`build.sh`), brez napak BibTeX, nedefiniranih sklicev, manjkajočih znakov in presežnih vrstic. Število strani je lastnost tega vzorca; po vnosu lastne vsebine ali podpisane teme se spremeni.

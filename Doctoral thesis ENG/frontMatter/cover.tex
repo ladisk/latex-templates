@@ -1,0 +1,24 @@
+% this page is generated automatically, enter the details in thesisData.tex
+
+\thispagestyle{empty}
+\AddToHookNext{shipout/foreground}{%
+  \begingroup
+  \linespread{1}\selectfont
+  \setlength{\parindent}{0pt}
+  \setlength{\parskip}{0pt}
+  % Baseline position, font size, line spacing, text.
+  \newcommand{\coverField}[4]{%
+    \put(88.5bp,-#1bp){%
+      \parbox[t]{155mm}{\centering
+        \fontsize{#2bp}{#3bp}\selectfont #4\par}}}
+
+  \coverField{98}{14}{18.6}{\textbf{UNIVERSITY OF LJUBLJANA}}
+  \coverField{130}{14}{18.6}{Faculty of Mechanical Engineering}
+  \coverField{319}{20}{26.5}{\textbf{\titleEn}}
+  \coverField{413}{14}{18.6}{\thesisType}
+  \coverField{469.5}{14}{18.5}{Submitted to the Faculty of Mechanical Engineering of the University of Ljubljana to obtain the scientific title of Doctor of Philosophy}
+  \coverField{566.5}{16}{21.2}{\textbf{\thesisAuthor}}
+  \coverField{753}{14}{18.6}{Ljubljana, \defenceMonth~\defenceYear}
+  \endgroup
+}
+\null

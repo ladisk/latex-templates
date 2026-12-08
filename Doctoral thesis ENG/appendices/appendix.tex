@@ -1,0 +1,154 @@
+\appendixchapter[Detailed Formatting Guidelines for Theses at the Faculty of Mechanical Engineering]{Detailed Formatting Guidelines for Theses\\at the Faculty of Mechanical Engineering}\label{cha:appendix}
+% Commands typeset with \verb cannot be hyphenated, so allow wider spacing.
+\setlength{\emergencystretch}{3em}
+
+An appendix or appendices may only be added \textbf{exceptionally}. They should contain information that is necessary to demonstrate completeness but would disrupt the main report because it would distract the reader from the main topic. This includes, for example, longer derivations of equations, numerical calculations, repetitive diagrams, program listings, etc. This document contains an appendix presenting details on the proper use of the thesis template and the formatting guidelines that must be followed when preparing a thesis.
+
+As can be seen from this template, neither the heading of the \textbf{References} chapter nor the headings of any appendices (e.g.~\textbf{Appendix~A}) may be numbered, but they must be included in the table of contents. Any headings at lower unnumbered levels (e.g.~subheadings in appendices) must not be included in the table of contents.
+
+Two completely blank, unnumbered pages are inserted at the end of the document, representing a blank inserted sheet, similar to the one at the beginning of the thesis immediately after the main title page. This sheet is inserted by the print shop and is intended for the proper binding of the thesis.
+
+\section*{Editing and Compiling the Template}
+
+In \texttt{thesisData.tex}, enter the details of the doctoral thesis, including the doctoral programme, then edit the abstracts, the acknowledgements, the lists, the Slovenian parts and the content files. Compile the main file \texttt{template.tex} with Tectonic, or with XeLaTeX and BibTeX (PDFLaTeX is not supported):
+\begin{verbatim}
+xelatex template.tex
+bibtex template
+xelatex template.tex
+xelatex template.tex
+\end{verbatim}
+The scripts \texttt{build.sh} (macOS/Linux) and \texttt{build.ps1} (Windows) do the same. The text font is the freely available TeX Gyre Termes, so Times New Roman does not need to be installed. In the editor (e.g.~TeXstudio), set \texttt{template.tex} as the root document and XeLaTeX as the compiler.
+
+\section*{Front Matter}
+
+Save the University of Ljubljana's decision approving the doctoral thesis topic as \texttt{topic.pdf} alongside the main file. All of its pages are included. If the file does not exist yet, the template prints a placeholder page. To omit the acknowledgements, use the command \verb|\acknowledgementsfalse|. An empty \verb|\cosupervisor| field omits the co-supervisor line. Page numbering starts at the inner title page, and page numbers are printed from the acknowledgements or the abstract onwards. The Introduction starts on page~1. Pages are numbered up to and including the Data Management Plan (DMP); from Appendix~A onwards, including the Curriculum Vitae, page numbers are not printed. The DMP automatically prints the author's name, the doctoral programme and the thesis title from \texttt{thesisData.tex}.
+
+\section*{Use of the Predefined Styles in the Template}
+
+Use this template to write the thesis; it contains \textbf{predefined styles} that ensure a uniform final format of doctoral theses at the Faculty of Mechanical Engineering. The styles are defined in \texttt{settings.tex}, so do not change them. Use the following commands for the individual parts of the text:
+\begin{itemize}
+\item \verb|\chapter{...}| for numbered first-level chapter headings (e.g.~\textbf{1 Introduction}),
+\item \verb|\section{...}| and \verb|\subsection{...}| for numbered second- and third-level headings, which appear in the table of contents,
+\item \verb|\subsubsection{...}| for unnumbered fourth-level headings, which do not appear in the table of contents,
+\item \verb|\appendixchapter{...}| to start a new appendix,
+\item \verb|\section*{...}| for unnumbered subheadings in appendices,
+\item the \verb|itemize| environment for lists; the style of the first and second list levels is already set.
+\end{itemize}
+
+\section*{Guidelines for Inserting and Formatting Tables}
+
+Tables are numbered automatically with the chapter number and the sequential table number, separated by a full stop (e.g.~2.1). Insert the table caption with the \verb|\caption{...}| command above the table content. The table content is automatically set in 10~pt. Tables must be legible, clear and well organised. Any notes or, for example, a legend may be written below a table or figure in a smaller font size (10~pt or 8~pt), as shown in Table~\ref{tab:efficiency}. Tables and figures are referred to in regular type and with a capital initial letter, as in the previous sentence. All tables and figures must be mentioned in the text before they appear in the thesis and must also be explained in more detail.
+
+The width of a table should not exceed the permitted text width on the page. If tables wider than 15.5~cm are inserted, the table must be placed on a separate page in landscape orientation. To do this, place the table in the \verb|landscape| environment (package \texttt{pdflscape}), which automatically puts it on a new page in landscape orientation.
+
+If possible, an individual table (or figure) is shown on a single page. If splitting a table across several pages cannot be avoided because of its size, 'continued on next page' is written at the bottom right of each page (if the table continues on the next page), and 'continued' at the top left of the next page (where the table continues). The entire table header must be repeated on each page, and the columns may be numbered if necessary. Use the \verb|longtable| environment for such tables; an example with a repeated header and continuation notes is given in \texttt{symbols/symbols.tex}.
+
+Tables must contain a horizontal border at the top and at the bottom (the \verb|\toprule| and \verb|\bottomrule| commands of the \texttt{booktabs} package). Delete the vertical side borders and inner borders if this does not reduce clarity. Tables should have a uniform appearance throughout the thesis and should not be inserted as images.
+
+\section*{Guidelines for Inserting and Formatting Figures}
+
+Figures are numbered automatically with the chapter number and the sequential figure number, separated by a full stop (e.g.~2.1). Insert the figure caption with the \verb|\caption{...}| command below the figure. Combine several related parts of a figure into a single figure with the \verb|subfigure| environment (package \texttt{subcaption}), as shown in Figure~\ref{fig:diagrams}.
+
+Figures must be legible, clear and well organised. Scanned figures should have the highest possible resolution. Figures that you create yourself with programs such as \emph{Inkscape}, \emph{CorelDraw}, \emph{Photoshop}, \emph{PowerPoint}, etc.\ should be saved in vector *.pdf format or exported at a resolution of 600~dpi in *.png or *.jpg format. In this way, all details will be preserved when the document is converted to *.pdf, and the highest possible resolution will be ensured when printing. When sizing figures, consider the amount of information the figure conveys and adjust its size accordingly (simple diagrams do not need to extend over half a page).
+
+\section*{Guidelines for Inserting and Formatting Equations}
+
+To insert a numbered equation, use the \verb|equation| environment and, immediately after the start of the environment, set a label for cross-referencing with the \verb|\label{eq:...}| command. Equations are aligned 0.5~cm from the left text margin, which is already set in the template.
+
+Equation numbers are written in round brackets at the end of the last line containing the equation. Equation numbering starts with the number of the first-level chapter in which the equation is located, and the second number is the sequential number of the equation within that chapter. Numbering is automatic and is updated when new equations are inserted.
+
+\section*{Cross-Referencing Parts of the Text}
+
+Refer to figures, tables, equations and chapters with the \verb|\ref{...}| command, or for equations with the \verb|\eqref{...}| command, which prints the equation number in round brackets. Set the label of the element you refer to with the \verb|\label{...}| command. The command prints only the number, so write the preceding word yourself and join it to the number with a non-breaking space \verb|~|, e.g.~\verb|in Figure~\ref{fig:texture}| or \verb|in Equation~\eqref{eq:F}|. In this way, the references remain correct even if, for example, new figures or tables are inserted into the text.
+
+Chapter headings can be referred to in a similar way. The \verb|\chapterref{...}| command prints the chapter number and title in bold, e.g.~\chapterref{sec:figures}.
+
+\section*{Reference List}
+
+The reference list must be left-aligned and formatted in accordance with the examples given below. In this template, the reference list is formatted automatically by the \texttt{FS2026-en.bst} style from the data in \texttt{References.bib}; the corresponding entry type is given in brackets. In general, the reference list must include:
+
+\begin{itemize}
+
+\item \textbf{for a book or monograph} (\verb|@book|):
+
+\nopagebreak[4]\par Author or editor: \emph{Book title}. Edition (if any). Publisher, place, year of publication. DOI (if available).
+
+\item \textbf{for a chapter in a book} (\verb|@incollection|):
+
+\nopagebreak[4]\par Author: Chapter title. In: Editor: \emph{Book title}. Edition (if any). Publisher, place and year of publication, first and last page numbers of the chapter. DOI (if available).
+
+\item \textbf{for a journal article} (\verb|@article|):
+
+\nopagebreak[4]\par Author: Article title. \emph{Journal name} volume (year of publication). DOI (if available).
+
+\item \textbf{for a conference paper} (\verb|@inproceedings|):
+
+\nopagebreak[4]\par Author: Paper title. In: Editor: \emph{Proceedings title}. Place, year of the conference, first and last page numbers of the paper (if available). DOI (if available).
+
+\item \textbf{for websites} (\verb|@misc| with the \verb|url| and \verb|urldate| fields):
+
+\nopagebreak[4]\par Author (if given): Title of the contribution. URL: web link, accessed: date of access.
+
+\item \textbf{for theses and doctoral dissertations} (\verb|@phdthesis| or \verb|@mastersthesis|):
+
+\nopagebreak[4]\par Author: Title of the work. Type of work. Institution, place, year of publication.
+
+\end{itemize}
+
+For references with more than two authors or more than two editors, list the first two authors or editors and end the list with the phrase \emph{et al.} The \texttt{FS2026-en.bst} style does this automatically, so list all authors in \texttt{References.bib}.
+
+For citing sources whose format is not clearly defined in the previous paragraph, see the reference list samples in the following section. Follow the recommendations of the SIST ISO 690:2021 standard.
+
+\subsection*{Reference List Samples}
+
+\Needspace{6\baselineskip}
+For books:
+
+\fsbibexample{1}{K. H. Grote, H. Hefazi (eds.): \emph{Springer Handbook of Mechanical Engineering}. Springer, Cham, 2021. DOI: 10.1007/978-3-030-47035-7.}
+
+\fsbibexample{2}{A. F. Bower: \emph{Applied Mechanics of Solids}. 2nd edition. CRC Press, Boca Raton, 2025. DOI: 10.1201/9781003617280.}
+
+\Needspace{6\baselineskip}
+For chapters in a book:
+
+\fsbibexample{3}{P. Stephan, F. Dammel \emph{et al.}: Thermodynamics. In: K. H. Grote, H. Hefazi (eds.): \emph{Springer Handbook of Mechanical Engineering}. Springer, Cham, 2021, pp. 61–128. DOI: 10.1007/978-3-030-47035-7\_3.}
+
+\Needspace{6\baselineskip}
+For journal articles:
+
+\fsbibexample{4}{Y. H. Tsao, D. F. Evans \emph{et al.}: Long-Range Attractive Force Between Hydrophobic Surfaces Observed by Atomic Force Microscopy. \emph{Science} 262 (1993). DOI: 10.1126/science.8211182.}
+
+\fsbibexample{5}{Y. Zhang, C. Duan \emph{et al.}: Differential Tooth Surface Modification Method for Reducing Vibration in Spiral Bevel and Hypoid Gears. \emph{Strojniški vestnik – Journal of Mechanical Engineering} 71 (2025). DOI: 10.5545/sv-jme.2024.1249.}
+
+\Needspace{6\baselineskip}
+For conference papers:
+
+\fsbibexample{6}{K. Žibert, G. Turk \emph{et al.}: Eksperimentalna študija tokovnih razmer v modelu človeškega srca s pomožno srčno črpalko. In: B. Harl, N. Gubeljak (eds.): \emph{Kuhljevi dnevi 2025}. Ankaran, 2025, pp. 142–151.}
+
+\fsbibexample{7}{M. C. Niculuţǎ, C. Veje: Analysis of the thermal behavior of a LiFePO\textsubscript{4} battery cell. In: D. Petit, C. L. Nilliot (eds.): \emph{6th European Thermal Sciences Conference (Eurotherm 2012)}. Poitiers, 2012. DOI: 10.1088/1742-6596/395/1/012013.}
+
+\Needspace{6\baselineskip}
+For online sources:
+
+\fsbibexample{8}{Gyroid. URL: \url{https://mathworld.wolfram.com/Gyroid.html}, accessed: 23 December 2025.}
+
+\fsbibexample{9}{P. Dawkins: Conjugate and Modulus. URL: \url{https://tutorial.math.lamar.edu/Extras/ComplexPrimer/ConjugateModulus.aspx}, accessed: 23 December 2025.}
+
+\Needspace{6\baselineskip}
+For doctoral dissertations and other theses:
+
+\fsbibexample{10}{A. Žnidaršič: \emph{Izdelava avtomatiziranega stroja za lupljenje krompirja}. Doctoral dissertation. Faculty of Mechanical Engineering, Ljubljana, 2025.}
+
+\Needspace{6\baselineskip}
+For publications of organisations:
+
+\fsbibexample{11}{Letno poročilo podjetja Merkur d.d. Kranj. Merkur d.d., Kranj, 2005.}
+
+\fsbibexample{12}{Statistični letopis Republike Slovenije 2009. Statistični urad Republike Slovenije, Ljubljana, 2009.}
+
+\Needspace{6\baselineskip}
+For legislation and standards:
+
+\fsbibexample{13}{Zakon o gospodarskih družbah (ZGD-1). Uradni list RS, No. 65/09.}
+
+\fsbibexample{14}{ISO 690:2021. Information and documentation — Guidelines for bibliographic references and citations to information resources. International Organization for Standardization, 2021.}

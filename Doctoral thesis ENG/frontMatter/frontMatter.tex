@@ -1,0 +1,32 @@
+% Cover page, its blank back page and a blank binding sheet.
+\pagestyle{empty}
+\hypersetup{pageanchor=false}
+\input{frontMatter/cover}
+
+\clearpage
+\blankpage
+\blankpage
+\blankpage
+
+% Page counting of the formal pages starts with the inner title page (i).
+\pagenumbering{roman}
+\hypersetup{pageanchor=true}
+\input{frontMatter/titlePage}
+
+\cleardoublepage
+
+\IfFileExists{\topicFile}{%
+  \includepdf[pages=-,pagecommand={\thispagestyle{empty}}]{\topicFile}
+}{%
+  \thispagestyle{empty}
+  [Space for the University of Ljubljana's decision approving the doctoral thesis
+  topic. Save the file \texttt{topic.pdf} next to the main file \texttt{template.tex}.]
+  \clearpage}
+
+\cleardoublepage
+
+\pagestyle{fancy_nohead}
+
+\ifacknowledgements\input{frontMatter/acknowledgements}\fi
+\input{frontMatter/abstract}
+\input{frontMatter/contents}

@@ -5,21 +5,25 @@ ENTRY
   { author editor title booktitle journal volume number edition publisher
     address year pages school institution type howpublished note doi url urldate }
   {} {}
-INTEGERS { nameptr numnames shown }
+INTEGERS { nameptr numnames shown namelimit }
 STRINGS { names result part pending tmp }
 FUNCTION {names.format}
 { 'names :=
   names num.names$ 'numnames :=
-  numnames #2 > { #2 'shown := } { numnames 'shown := } if$
+  #2 'namelimit :=
+  numnames namelimit > { namelimit 'shown := } { numnames 'shown := } if$
   #1 'nameptr :=
   "" 'result :=
   { nameptr shown #1 + < }
   { names nameptr "{f.~}{vv~}{ll}{, jj}" format.name$ 'part :=
-    nameptr #1 > { result ", " * 'result := } 'skip$ if$
-    result part * 'result :=
+    part "others" =
+      { result " \textit{et~al.}" * 'result := }
+      { nameptr #1 > { result ", " * 'result := } 'skip$ if$
+        result part * 'result := }
+    if$
     nameptr #1 + 'nameptr :=
   } while$
-  numnames #2 > { result " \textit{et~al.}" * 'result := } 'skip$ if$
+  numnames shown > { result " \textit{et~al.}" * 'result := } 'skip$ if$
   result
 }
 % Izpise locilo prejsnjega dela in nato ta del. Zakljucno cakajoce locilo

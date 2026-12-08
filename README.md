@@ -2,9 +2,10 @@
 
 Nove predloge po navodilih FS iz septembra 2026 so v mapah
 [Zakljucna dela](Zakljucna%20dela/README.md) (zaključne naloge, diplomska
-in magistrska dela) in [Doktorska dela](Doktorska%20dela/README.md).
-Glavna datoteka je v obeh mapah predloga.tex;
-uporabljata XeLaTeX in BibTeX. Stare predloge so ohranjene v mapi _depreciated.
+in magistrska dela), [Final thesis ENG](Final%20thesis%20ENG/README.md)
+(angleška različica zaključnih del, glavna datoteka template.tex) in
+[Doktorska dela](Doktorska%20dela/README.md). Glavna datoteka slovenskih predlog
+je predloga.tex; vse predloge uporabljajo XeLaTeX in BibTeX. Stare predloge so ohranjene v mapi _depreciated.
 
 LaTeX predloge za študente Fakultete za strojništvo Univerze v Ljubljani.
 Bodite pozorni, da je Miktex lokalno posodobljen.
