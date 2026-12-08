@@ -1,0 +1,1 @@
+English-language figure examples from ENG_final_theses. The composite figure_2_3.pdf combines shots_a.png and shots_b.png with panel labels. Replace these examples with your own figures and update the paths in theory/theoreticalBackground.tex.

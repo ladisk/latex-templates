@@ -1,0 +1,46 @@
+% !TeX program = xelatex
+% !TeX spellcheck = en_GB
+\documentclass[12pt,a4paper,twoside,openright,fleqn]{book}
+\input{settings}
+\input{thesisData}
+
+\begin{document}
+\input{frontMatter/frontMatter}
+\input{symbols/symbols}
+
+\cleardoublepage
+\pagenumbering{arabic}
+\pagestyle{content}
+\input{introduction/introduction}
+\input{theory/theoreticalBackground}
+\input{methodology/methodology}
+\input{results/results}
+\input{discussion/discussion}
+\input{conclusions/conclusions}
+
+\cleardoublepage
+
+\renewcommand{\bibsection}{%
+	\chapter*{References}%
+	\markboth{References}{}%
+	\phantomsection
+	\addcontentsline{toc}{chapter}{\protect\tocnoindent References}%
+	\label{cha:references}%
+}
+
+\bibliographystyle{FS2026-en}
+\bibliography{References}
+
+\cleardoublepage
+\pagestyle{fancy_nohead}
+\input{slovenian/introduction}
+\input{slovenian/extendedSummary}
+\input{slovenian/conclusions}
+
+\clearpage
+\input{appendices/appendix}
+
+\cleardoublepage
+\blankpage
+\blankpage
+\end{document}

@@ -1,9 +1,12 @@
-\predpoglavjevkazalu{Seznam uporabljenih simbolov}
+\predpoglavjevkazalu[13.2bp]{Seznam uporabljenih simbolov}
 % Glava preglednice je v Wordu 38 pt pod črto naslova (pri besedilu 35,6 pt).
 \setlength{\LTpre}{3.3pt}
+\begingroup
+\fontsize{12bp}{13.8bp}\selectfont
+\renewcommand{\arraystretch}{1.29}
 % Ločite latinske in grške simbole
 % Enote so pokončne, skalarne veličine poševne, vektorji krepko poševni.
-\begin{longtable}[l]{@{}p{22mm}p{28mm}p{\dimexpr\textwidth-50mm-4\tabcolsep\relax}@{}}
+\begin{longtable}[l]{@{\hspace{5.5bp}}p{29.72mm}p{18.29mm}>{\raggedright\arraybackslash}p{\dimexpr\textwidth-48.01mm-4\tabcolsep-5.5bp\relax}@{}}
 \toprule
 Oznaka & Enota & Pomen\\ \midrule
 \endfirsthead
@@ -20,8 +23,8 @@ $D$ & $\mathrm{m^2\,s^{-1}}$ & difuzijski koeficient\\
 $d$ & $\mathrm{mm}$ & premer\\
 $P$ & $\mathrm{Pa,\ bar}$ & tlak\\
 $V$ & $\mathrm{m^3}$ & volumen\\
-$v$ & $\mathrm{m\,s^{-1}}$ & hitrost\\
 \multicolumn{3}{@{}l}{~}\\
+$v$ & $\mathrm{m\,s^{-1}}$ & hitrost\\
 $\gamma$ & $\mathrm{m^2\,l^{-1}}$ & stopnja povečevanja mašenja\\
 $\varepsilon$ & $/$ & učinkovitost\\
 $\eta$ & $\mathrm{Pa\,s}$ & dinamična viskoznost\\
@@ -30,17 +33,21 @@ $\eta$ & $\mathrm{Pa\,s}$ & dinamična viskoznost\\
 \multicolumn{3}{@{}l}{Indeksi}\\
 \midrule
 \multicolumn{3}{@{}l}{~}\\
-$\mathrm{cel}$ & & celotni\\
-$\mathrm{f}$ & & filtracija\\
-$\mathrm{k}$ & & koncentrat\\
-$\mathrm{p}$ & & permeat\\
-$\mathrm{z}$ & & začetni\\
+$\mathrm{cel}$ & celotni &\\
+$\mathrm{f}$ & filtracija &\\
+$\mathrm{k}$ & koncentrat &\\
+$\mathrm{p}$ & permeat &\\
+$\mathrm{z}$ & začetni &\\
 \end{longtable}
+\endgroup
 
-\predpoglavjevkazalu{Seznam uporabljenih okrajšav}
+\predpoglavjevkazalu[5.2bp]{Seznam uporabljenih okrajšav}
 % Okrajšave razvrstite po abecedi. Pri tujih besednih zvezah navedite
 % slovenski pomen in nato izvirno besedno zvezo v poševnem tisku.
-\begin{longtable}[l]{@{}p{34mm}p{\dimexpr\textwidth-34mm-2\tabcolsep\relax}@{}}
+\begingroup
+\fontsize{12bp}{13.8bp}\selectfont
+\renewcommand{\arraystretch}{1.29}
+\begin{longtable}[l]{@{\hspace{5.5bp}}p{32.3mm}>{\raggedright\arraybackslash}p{\dimexpr\textwidth-32.3mm-2\tabcolsep-5.5bp\relax}@{}}
 \toprule
 Okrajšava & Pomen\\ \midrule
 \endfirsthead
@@ -63,5 +70,6 @@ TOC & skupna količina vseh organskih spojin v vzorcu (angl.~Total Organic Carbo
 TSS & količina vseh suspendiranih trdnih delcev v vzorcu (angl.~Total Suspended Solids)\\
 UF & ultrafiltracija\\
 \end{longtable}
+\endgroup
 % Privzeti odmik pred preglednicami longtable v nadaljevanju dokumenta.
 \setlength{\LTpre}{\bigskipamount}
