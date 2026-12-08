@@ -1,6 +1,6 @@
 # Bachelor's and Master's Thesis Template at FS — September 2026
 
-English version of the Slovenian LaTeX template in `Zakljucna dela` and of the Word document `Predloga-zakljucnih-del-na-FS-september2026_v2.docx`. Terminology follows the previous English template in `_depreciated`.
+English version of the Slovenian LaTeX template in `Zakljucno delo SLO` and of the Word document `Predloga-zakljucnih-del-na-FS-september2026_v2.docx`. Terminology follows the previous English template (formerly in `_depreciated`, available in the repository history).
 
 ## Edit the template
 

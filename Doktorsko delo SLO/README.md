@@ -3,7 +3,7 @@
 Slovenska predloga za doktorska dela na Fakulteti za strojništvo UL.
 Vsebina in oblika sledita Wordovi predlogi doktorskih del FS v2
 (Predloga_doktorskih_del_na_FS_september2026_v2.docx). Bibliografski slog in
-postopek prevajanja sta enaka kot v predlogi [Zakljucna dela](../Zakljucna%20dela/README.md).
+postopek prevajanja sta enaka kot v predlogi [Zakljucno delo SLO](../Zakljucno%20delo%20SLO/README.md).
 
 ## Uporaba
 

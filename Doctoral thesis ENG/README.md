@@ -1,6 +1,6 @@
 # Doctoral Thesis Template at FS — September 2026
 
-LaTeX version of the Word document `Template-for-Doctoral-Theses-at-FS-september2026-v2.docx`. The commands and formatting follow the English bachelor's/master's template in `Final thesis ENG`; the layout follows the Slovenian doctoral template in `Doktorska dela`.
+LaTeX version of the Word document `Template-for-Doctoral-Theses-at-FS-september2026-v2.docx`. The commands and formatting follow the English bachelor's/master's template in `Final thesis ENG`; the layout follows the Slovenian doctoral template in `Doktorsko delo SLO`.
 
 ## Edit the template
 
