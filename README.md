@@ -2,7 +2,7 @@
 
 Nove predloge po navodilih FS iz septembra 2026 so v mapah
 [Zakljucna dela](Zakljucna%20dela/README.md) (zaključne naloge, diplomska
-in magistrska dela), [Zakljucna dela ENG](Zakljucna%20dela%20ENG/README.md)
+in magistrska dela), [Final thesis ENG](Final%20thesis%20ENG/README.md)
 (angleška različica zaključnih del, glavna datoteka template.tex) in
 [Doktorska dela](Doktorska%20dela/README.md). Glavna datoteka slovenskih predlog
 je predloga.tex; vse predloge uporabljajo XeLaTeX in BibTeX. Stare predloge so ohranjene v mapi _depreciated.
