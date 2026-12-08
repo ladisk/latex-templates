@@ -1,9 +1,10 @@
 \predpoglavjevkazalu{Seznam uporabljenih simbolov}
-% Glava preglednice je v Wordu 38 pt pod črto naslova (pri besedilu 35,6 pt).
-\setlength{\LTpre}{3.3pt}
+\begingroup
+\renewcommand{\arraystretch}{1.3}
+\setlength{\tabcolsep}{0pt}
 % Ločite latinske in grške simbole
 % Enote so pokončne, skalarne veličine poševne, vektorji krepko poševni.
-\begin{longtable}[l]{@{}p{22mm}p{28mm}p{\dimexpr\textwidth-50mm-4\tabcolsep\relax}@{}}
+\begin{longtable}[l]{@{}p{34mm}p{22mm}>{\raggedright\arraybackslash}p{\dimexpr\textwidth-56mm\relax}@{}}
 \toprule
 Oznaka & Enota & Pomen\\ \midrule
 \endfirsthead
@@ -20,8 +21,8 @@ $D$ & $\mathrm{m^2\,s^{-1}}$ & difuzijski koeficient\\
 $d$ & $\mathrm{mm}$ & premer\\
 $P$ & $\mathrm{Pa,\ bar}$ & tlak\\
 $V$ & $\mathrm{m^3}$ & volumen\\
-$v$ & $\mathrm{m\,s^{-1}}$ & hitrost\\
 \multicolumn{3}{@{}l}{~}\\
+$v$ & $\mathrm{m\,s^{-1}}$ & hitrost\\
 $\gamma$ & $\mathrm{m^2\,l^{-1}}$ & stopnja povečevanja mašenja\\
 $\varepsilon$ & $/$ & učinkovitost\\
 $\eta$ & $\mathrm{Pa\,s}$ & dinamična viskoznost\\
@@ -30,17 +31,21 @@ $\eta$ & $\mathrm{Pa\,s}$ & dinamična viskoznost\\
 \multicolumn{3}{@{}l}{Indeksi}\\
 \midrule
 \multicolumn{3}{@{}l}{~}\\
-$\mathrm{cel}$ & & celotni\\
-$\mathrm{f}$ & & filtracija\\
-$\mathrm{k}$ & & koncentrat\\
-$\mathrm{p}$ & & permeat\\
-$\mathrm{z}$ & & začetni\\
+$\mathrm{cel}$ & celotni &\\
+$\mathrm{f}$ & filtracija &\\
+$\mathrm{k}$ & koncentrat &\\
+$\mathrm{p}$ & permeat &\\
+$\mathrm{z}$ & začetni &\\
 \end{longtable}
+\endgroup
 
 \predpoglavjevkazalu{Seznam uporabljenih okrajšav}
 % Okrajšave razvrstite po abecedi. Pri tujih besednih zvezah navedite
 % slovenski pomen in nato izvirno besedno zvezo v poševnem tisku.
-\begin{longtable}[l]{@{}p{34mm}p{\dimexpr\textwidth-34mm-2\tabcolsep\relax}@{}}
+\begingroup
+\renewcommand{\arraystretch}{1.3}
+\setlength{\tabcolsep}{0pt}
+\begin{longtable}[l]{@{}p{30mm}>{\raggedright\arraybackslash}p{\dimexpr\textwidth-30mm\relax}@{}}
 \toprule
 Okrajšava & Pomen\\ \midrule
 \endfirsthead
@@ -63,5 +68,4 @@ TOC & skupna količina vseh organskih spojin v vzorcu (angl.~Total Organic Carbo
 TSS & količina vseh suspendiranih trdnih delcev v vzorcu (angl.~Total Suspended Solids)\\
 UF & ultrafiltracija\\
 \end{longtable}
-% Privzeti odmik pred preglednicami longtable v nadaljevanju dokumenta.
-\setlength{\LTpre}{\bigskipamount}
+\endgroup

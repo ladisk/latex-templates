@@ -1,0 +1,215 @@
+\chapter{State of the Art}\label{cha:state_of_the_art}
+
+Regardless of whether the thesis is theoretically or experimentally oriented, the fundamentals of the topic addressed must be covered first.
+
+\section{Subsections and Styles}\label{sec:subsections}
+
+This is an example of text following a second-level subsection heading. Divide the individual parts of the content into subsections in a meaningful way; these should be appropriately titled and consecutively numbered (chapter numbering should be automatic). The style of the subsection headings should correspond to the predefined styles shown in this template and described in detail in \textbf{Appendix~\ref{cha:appendix}}.
+
+\subsection{Third-Level Subsection}\label{sec:third_level}
+
+This is an example of text following a third-level subsection heading. Chapters at the 1st, 2nd and 3rd levels are numbered and also appear in the table of contents, which is already set up in the template. A maximum of 4 heading levels may be used, whereby the fourth level is not numbered and does not appear in the table of contents.
+
+\subsubsection{Fourth-Level Subsection}
+
+This is an example of text following a fourth-level subsection heading. A fourth-level subsection is not numbered and does not appear in the table of contents, which is already set up in the template.
+
+\section{Paragraphs and Lists}\label{sec:paragraphs}
+
+The first lines of paragraphs should not be indented. Do not insert additional empty lines between paragraphs. The use of \textbf{bold type} in the text is appropriate (but not necessary):
+
+\begin{itemize}
+
+\item when a concept that is very important for understanding the thesis is mentioned and defined in the text for the first time,
+
+\item when we wish to particularly emphasise a part or an idea,
+
+\item when we wish to visibly separate individual parts of the text in a list.
+
+\end{itemize}
+
+{\sloppy When words from foreign languages are used in the text, they are written in \emph{italics}. \underline{Underlined} \underline{text} is generally not used.\par}
+
+\subsubsection{List Levels}
+
+Regardless of how many hierarchical levels of bullet points are used for lists in the text (usually no more than 2), always use the same combination and manner of marking the individual bullet levels throughout the text. This ensures a uniform appearance. The style for each bullet level is already set.
+
+Details of the styles for the 1st and 2nd list levels are described in \textbf{Appendix~\ref{cha:appendix}}.
+
+\begin{itemize}
+
+\item example of the 1st list level:
+
+\begin{itemize}
+
+\item example of the 2nd list level,
+
+\item example of the 2nd list level,
+
+\end{itemize}
+
+\end{itemize}
+
+Do not insert empty lines between bullet points or before a new paragraph of text following the last bullet point.
+
+\section{Tables}\label{sec:tables}
+
+Tables must have captions, and must be consecutively numbered and formatted as specified in the instructions in \textbf{Appendix~\ref{cha:appendix}}. Tables and their captions should be left-aligned. Do not insert additional empty lines between the text preceding a table, the table caption and the table.
+
+A table caption should begin with a capital letter and end with a full stop, as shown in the example of Table~\ref{tab:efficiency}. The caption should be informative enough for the content of the table to be understood as a stand-alone element.
+
+A table should be placed in the text in a meaningful way. A table is usually placed below the paragraph in which it is first mentioned. If, for a smoother layout of the text, the table is placed differently, it should be placed close to its first mention in the text, but after the first mention. When referring to tables and other parts of the text, follow the instructions described in \textbf{Appendix~\ref{cha:appendix}}.
+
+\begin{table}[htbp]
+\caption{Efficiency of processes for removing various water pollutants.}\label{tab:efficiency}
+\centering
+\fontsize{10bp}{11.5bp}\selectfont
+\setlength{\tabcolsep}{3.4bp}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}m{42mm}*{4}{>{\centering\arraybackslash}m{24mm}}@{}}
+\toprule
+\multicolumn{1}{c}{Process} & Removal of microorganisms & Removal of suspended solids & Removal of dissolved inorganic substances & Removal of dissolved organic substances \\
+\midrule
+\textbf{Biological} &  &  &  &  \\
+Activated sludge & \textbf{+} & \textbf{+} & \textbf{-} & \textbf{+} \\
+Anaerobic treatment & \textbf{-} & \textbf{+} & \textbf{-} & \textbf{+} \\
+Biofilters & \textbf{-} & \textbf{-} & \textbf{-} & \textbf{+} \\
+\textbf{Physical} &  &  &  &  \\
+Carbon adsorption: &  &  &  &  \\
+granular & \textbf{-} & \textbf{+} & \textbf{-} & \textbf{+} \\
+powdered & \textbf{+} & \textbf{+} & \textbf{-} & \textbf{+} \\
+Conventional filtration & \textbf{-} & \textbf{+} & \textbf{-} & \textbf{-} \\
+Flocculation + sedim. & \textbf{+} & \textbf{+} & \textbf{-} & \textbf{-} \\
+Membrane processes &  &  &  &  \\
+MF & \textbf{+} & \textbf{+} & \textbf{-} & \textbf{-} \\
+\bottomrule
+\end{tabular*}
+\par\vspace{3bp}{\raggedright\fontsize{8bp}{9.6bp}\selectfont Legend: \textbf{+} removal is efficient, \ensuremath{\circ}\textbf{ }removal is partial, \textbf{-} no removal\par}
+\end{table}
+
+If a table or part of a table is taken from another source, the source must be cited, as shown in the example of Table~\ref{tab:consumption}. If the entire table is taken from another source, the reference number is added to the table caption. If only certain values or text within cells are taken from another source, these may be cited in the individual cells or at the end of the respective row.
+
+\begin{table}[htbp]
+\caption{Cumulative water consumption at all filtration units in 2012 \cite{grote2021}.}\label{tab:consumption}
+\centering
+\fontsize{10bp}{11.5bp}\selectfont
+\setlength{\tabcolsep}{3.4bp}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l*{7}{c}@{}}
+\toprule
+Month & \shortstack{$V_{\mathrm f}$\\{}[m$^3$]} & \shortstack{$V_{\mathrm{sp}}+V_{\text{kc,sp}}$\\{}[m$^3$]} & \shortstack{$V_{\mathrm v}$\\{}[m$^3$]} & \shortstack{$V_{\mathrm{p,tot}}$\\{}[m$^3$]} & \shortstack{$V_{\mathrm{pov}}+V_{\text{kc,pov}}$\\{}[m$^3$]} & \shortstack{$V_{\mathrm p}$\\{}[m$^3$]} & \shortstack{$\varepsilon_{\mathrm{UF}}$\\{}[\%]} \\
+\midrule
+January & 34785 & 2315 & 37100 & 34785 & 9192 & 25593 & 69.0 \\
+February & 28575 & 1574 & 30149 & 28575 & 8743 & 19832 & 65.8 \\
+March & 34002 & 1517 & 35519 & 34002 & 8963 & 25039 & 70.5 \\
+April & 32118 & 882 & 33081 & 32118 & 7516 & 24602 & 74.4 \\
+May & 33949 & 548 & 34497 & 33949 & 7457 & 26492 & 76.8 \\
+June & 37004 & 137 & 37141 & 37004 & 7175 & 29966 & 80.7 \\
+July & 34276 & 455 & 34731 & 34276 & 7145 & 27131 & 78.1 \\
+August & 15621 & 834 & 16455 & 15621 & 3200 & 12421 & 75.5 \\
+September & 29969 & 595 & 30564 & 29969 & 7937 & 22032 & 72.1 \\
+October & 31468 & 764 & 32232 & 31468 & 8242 & 23226 & 72.1 \\
+November & 29033 & 1143 & 30176 & 29033 & 8065 & 20968 & 69.5 \\
+December & 31874 & 1260 & 33134 & 31874 & 7463 & 24411 & 73.7 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\section{Figures}\label{sec:figures}
+
+Figures must have captions below them. Figures must be consecutively numbered and formatted as specified in \textbf{Appendix~\ref{cha:appendix}}. Figures and their captions should be centred, as shown in Figure~\ref{fig:texture}. Do not insert empty lines between the paragraph preceding a figure, the figure caption and the paragraph following the figure.
+
+A figure caption should begin with a capital letter and end with a full stop. The caption should be informative enough for the content of the figure to be understood as a stand-alone element. Figures must be of good quality and in English.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=101.5mm]{figures/texture.jpg}
+	\caption{Laser-textured and chemically etched aluminium sample imaged with a scanning electron microscope \cite{grote2021}.}\label{fig:texture}
+\end{figure}
+
+Each figure (e.g.~Figures~\ref{fig:polymerisation} and~\ref{fig:diagrams}) should be mentioned in the text before it appears and should also be explained in more detail. A figure is usually placed below the paragraph in which it is first mentioned. If, for a smoother layout of the text, the figure is placed differently, it should be placed close to its first mention in the text, but after the first mention. When referring to figures and other parts of the text, follow the instructions described in \textbf{Appendix~\ref{cha:appendix}}.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=55.2mm]{figures/polymers.jpg}
+	\caption{Schematic representation of the polymerisation process \cite{bower2025,stephan2021}.}\label{fig:polymerisation}
+\end{figure}
+
+If a figure or part of a figure is taken from another source, the source must be cited, as shown in the examples of Figures~\ref{fig:texture} and~\ref{fig:polymerisation}. If a figure contains a diagram, the quantities and units of all axes must be labelled clearly and consistently. Use a uniform style throughout the thesis (in figures, in equations and in the text) to separate axis titles and units. In diagrams, the axis name should be followed by the quantity symbol and the unit, written in square or round brackets (using only one of the two throughout). An example is shown in Figure~\ref{fig:diagrams}.
+
+\begin{figure}[htbp]
+	\centering
+	\begin{subfigure}[b]{77mm}
+		\centering
+		\includegraphics[width=\linewidth]{figures/shots_a.png}
+		\caption{}\label{fig:diagrams_a}
+	\end{subfigure}\hfill
+	\begin{subfigure}[b]{77mm}
+		\centering
+		\includegraphics[width=\linewidth]{figures/shots_b.png}
+		\caption{}\label{fig:diagrams_b}
+	\end{subfigure}
+	\caption{(a) Proportion of missed shots in a competition as a function of the training time preceding it. (b) Deformation as a function of loading time for two different specimens.}\label{fig:diagrams}
+\end{figure}
+
+Micrographs must have an appropriately marked length scale, as shown in Figure~\ref{fig:texture}. In a sequence of time-resolved images, the relative times should be indicated, as shown in Figure~\ref{fig:fall}.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=126.5mm]{figures/microscope.png}
+	\caption{Time sequence of a projectile falling into water from a height of (a) 2.1~m and (b) 4.1~m \cite{tsao1993}.}\label{fig:fall}
+\end{figure}
+
+As shown in Figures~\ref{fig:diagrams} and~\ref{fig:fall}, several related parts of a figure can be combined into a single figure, clearly divided into sub-figures, i.e.~(a), (b),\ldots{} Make sure that the figure remains clear. The individual sub-figures must be explained in the figure caption. When referring to an individual sub-figure in the text, give its letter in brackets immediately after the figure number, e.g.~Figure~\ref{fig:fall}(b).
+
+\section{Equations}\label{sec:equations}
+
+To insert an equation, use the \verb|equation| environment, which numbers the equation automatically in round brackets.
+
+Detailed instructions on inserting and formatting equations are given in \textbf{Appendix~\ref{cha:appendix}}.
+
+Examples of equations are shown below. Numbering starts with the number of the first-level chapter in which the equation is located, followed by the sequential number of the equation within that chapter. The equation and any quantities appearing in it for the first time must be explained in the text.
+
+This is an example of the mathematical expression of Newton’s second law
+
+\begin{equation}\label{eq:F}
+\bm{F}=m\bm{a},
+\end{equation}
+
+where $\bm{F}$ is the force, $m$ the mass of the body and $\bm{a}$ the acceleration of the body. An equation that forms part of a sentence ends with a punctuation mark if required. A stand-alone equation does not need punctuation. Two interesting equations are:
+
+\begin{equation}\label{eq:e}
+e=mc^2
+\end{equation}
+
+and
+
+\begin{equation}\label{eq:etot}
+e_{\mathrm{tot}}=\sum_{i=1}^{n}m_i c^2.
+\end{equation}
+
+Here, $e$ is the energy of a particle, $c$ is the speed of light and $e_\mathrm{tot}$ is the energy of the entire system.
+
+If necessary, refer in the text to the corresponding equation number using the full word, e.g.~Equation~\eqref{eq:F}. Instructions for adding references to specific parts of the text or to elements are described in \textbf{Appendix~\ref{cha:appendix}}.
+
+\subsection{Quantity Symbols}\label{sec:quantity_symbols}
+
+Letters of the Latin and Greek alphabets are usually used for quantity symbols and other symbols, sometimes with added subscripts and other characters. As shown in Equations \eqref{eq:F}--\eqref{eq:etot}, symbols of scalar quantities, e.g.~$e$ or $m$, must be written in italics, while vector and tensor (matrix) quantities, e.g.~the force $\bm{F}$, must be written in bold italics. Follow the rules of the ISO 80000 standard for this formatting.
+
+Subscripts are usually used when two quantities have the same symbol or when a quantity is to be specified further (e.g.~$_\mathrm{allow}$ for allowable, $_\mathrm{tot}$ for total, $_\mathrm{init}$ for initial, etc.). If these subscripts are descriptive, they are written upright.
+
+Subscripts denoting physical quantities are written in italics, e.g.~$c_p$, which represents the specific heat capacity at constant pressure.
+
+Subscripts denoting positions in a sequence, in a matrix, etc. are written in italics. An example is $\bm{F}_i$, which denotes the $i$-th force, or $\bm{A}_{ij}$, which denotes the element in the $i$-th row and $j$-th column of the matrix $\bm{A}$.
+
+\section{Citing and Referencing Sources}\label{sec:citing}
+
+When citing, follow the citation rules, which apply not only to theses but, in general, to any presentation in which the intellectual or material property of other authors is used. As far as possible, use recent, relevant international technical literature as sources. Online sources may account for \textbf{at most 25~\%} of all sources used in the thesis.
+
+All literature used must be cited in the text as you go, using consecutive numbers in square brackets; the reference list should therefore also be numbered according to the order in which the citations appear in the document. Various examples of appropriate citation are shown in the following paragraph.
+
+Zhang et al.~\cite{zhang2025} give an overview of the effects of surface treatment on the performance of a gear pair. An overview of the effects of surface treatment on the performance of a gear pair is given in \cite{zhang2025}.
+
+If a statement or piece of information that you cite refers to several sources, these must be given within a single pair of square brackets, for example \cite{grote2021,bower2025}, \cite{grote2021,bower2025,stephan2021,tsao1993} or \cite{grote2021,stephan2021,zhang2025,zibert2025,niculuta2012,gyroid,dawkins,znidarsic2025,merkur2005,surs2009,zgd1,iso690}. In LaTeX, the citations are combined automatically.
+
+The sequential number of the source cited in square brackets is repeated in the reference list. Reference list samples are given in \textbf{Appendix~\ref{cha:appendix}}. When the same reference is cited again later, the same number as in the first citation is used.
